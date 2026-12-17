@@ -9,11 +9,11 @@ redirect_from:
 
 {% include base_path %}
 
-<button name="button" class="btn" onclick="window.location.href='http://katherine-atwell.github.io/files/CV-updated.pdf'">Download CV</button>
+<button name="button" class="btn" onclick="window.location.href='{{ base_path }}/files/CV.pdf'">Download CV</button>
 
 <!-- <iframe src="https://docs.google.com/gview?url=https://katherine-atwell.github.io/files/CV-updated.pdf&embedded=true" width="100%" height="600px" style="border: none;"></iframe> -->
 
-<embed class="fitvidsignore" src="https://katherine-atwell.github.io/files/CV-updated.pdf" type="application/pdf" width="100%" height="800px" />
+<embed class="fitvidsignore" src="{{ base_path }}/files/CV.pdf" type="application/pdf" width="100%" height="800px" />
 
 
 <!-- ## Education
