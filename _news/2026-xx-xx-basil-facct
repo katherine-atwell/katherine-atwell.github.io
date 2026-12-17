@@ -1,0 +1,9 @@
+---
+title: "BASIL accepted to ACM FAccT 2026"
+collection: news
+permalink: /news/2026-basil-facct
+# TODO(Kate): set the acceptance date, then remove `published: false`
+published: false
+date: 2026-01-01
+description: "Our paper <a href='https://arxiv.org/abs/2508.16846'><i>BASIL: Bayesian Assessment of Sycophancy in LLMs</i></a> was accepted to <b>ACM FAccT 2026</b>!"
+---

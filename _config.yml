@@ -18,7 +18,8 @@ locale                   : "en-US"
 title                    : "Home"
 title_separator          : "-"
 name                     : &name "Katherine Atwell"
-description              : &description "Final-year PhD candidate conducting NLP research at Northeastern University."
+heading                  : "Katherine Atwell, PhD" # shown in the header window
+description              : &description "Katherine (Kate) Atwell, AI researcher working on LLM evaluation, sycophancy and AI safety."
 url                      : https://katherine-atwell.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "katherine-atwell/katherine-atwell.github.io"
@@ -90,12 +91,12 @@ analytics:
 author:
   name             : "Katherine (Kate) Atwell"
   avatar           : "profile_pic_mural_edited_cropped.png" #"profile-pic-mural.JPG"
-  bio              : "Computer Science PhD @ Northeastern University"
-  location         : 
+  bio              : "AI researcher: LLM evaluation and safety"
+  location         : "Cambridge, MA"
   employer         : 
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=VcmM93MAAAAJ&hl=en"
-  email            : "atwell.ka@northeastern.edu"
+  email            : "kate.atwell98@gmail.com"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
@@ -110,14 +111,14 @@ author:
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : "https://www.linkedin.com/in/katherine-atwell-530186128/"
+  linkedin         : "katherine-atwell-530186128"
   orcid            : 
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : "@katwellll"
+  twitter          : "@katwellll" # TODO(Kate): keep only if you still use this account
   vine             :
   weibo            :
   xing             :

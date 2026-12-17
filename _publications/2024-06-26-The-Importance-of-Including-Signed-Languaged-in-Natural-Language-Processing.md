@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/2024-06-26-The-Importance-of-Including-Signed-Languaged-in-Natural-Language-Processing
 date: 2024-06-26
 venue: 'Sign Language Machine Translation'
+venueinformal: 'Sign Language Machine Translation'
 citation: 'Kayo Yin, Katherine Atwell, Julie A Hochgesang, Malihe Alikhani. 2024. The Importance of Including Signed Languages in Natural Language Processing. In Sign Language Machine Translation. Springer Nature Switzerland.'
 authors: 'Katherine Atwell, Mandy Simons and Malihe Alikhani'
 paperurl: https://link.springer.com/chapter/10.1007/978-3-031-47362-3_3

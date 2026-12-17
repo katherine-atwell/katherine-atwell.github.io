@@ -4,7 +4,7 @@ collection: publications
 permalink: /publication/2025-07-27-Measuring-Bias-and-Agreement-in-Large-Language-Model-Presupposition-Judgments
 date: 2025-07-27
 venue: 'In the Findings of the Association for Computational Linguistics: ACL 2025'
-venueinformal: 'ACL Findings 2024'
+venueinformal: 'Findings of ACL 2025'
 citation: 'Katherine Atwell, Mandy Simons, and Malihe Alikhani. 2025. Measuring Bias and Agreement in Large Language Model Presupposition Judgments. In Findings of the Association for Computational Linguistics: ACL 2025, Vienna. Association for Computational Linguistics.'
 authors: 'Katherine Atwell, Mandy Simons and Malihe Alikhani'
 paperurl: https://aclanthology.org/2025.findings-acl.107.pdf
